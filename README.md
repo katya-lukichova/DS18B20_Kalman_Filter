@@ -1,0 +1,3 @@
+This task demonstrates temperature measurement on ESP32 using a DS18B20 sensor over the 1-Wire interface. The system collects 100 raw temperature samples with a fixed time interval and then applies a Kalman filter to reduce measurement noise. The results allow comparison between raw and filtered data to evaluate the effectiveness of signal smoothing.
+<img width="791" height="532" alt="image" src="https://github.com/user-attachments/assets/24def21f-0e20-4b75-8b95-0fb3ced9dde3" />
+<img width="755" height="753" alt="image" src="https://github.com/user-attachments/assets/b4f8d263-5531-40ec-aa92-91e9dd124d74" />
